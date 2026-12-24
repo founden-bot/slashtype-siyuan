@@ -1,0 +1,10 @@
+{
+  "name": "slashtype-siyuan",
+  "version": "1.0.0",
+  "description": "Expand /keyword text snippets in SiYuan blocks and optionally sync one library across Mac, Windows, browsers, and editors.",
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  }
+}
