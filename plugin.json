@@ -1,0 +1,42 @@
+{
+  "name": "slashtype-siyuan",
+  "author": "Slashtype",
+  "url": "https://github.com/founden-bot/slashtype-siyuan",
+  "version": "1.0.0",
+  "minAppVersion": "3.0.0",
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "all"
+  ],
+  "disabledInPublish": true,
+  "displayName": {
+    "default": "Slashtype",
+    "zh-CN": "Slashtype 文本扩展"
+  },
+  "description": {
+    "default": "Expand /keyword text snippets from SiYuan's slash menu and optionally sync one library across Mac, Windows, browsers, and editors.",
+    "zh-CN": "在思源笔记的 / 斜杠菜单中展开 /关键词 文本片段，可选跨 Mac、Windows、浏览器和编辑器同步片段库。"
+  },
+  "readme": {
+    "default": "README.md"
+  },
+  "icon": "icon.png",
+  "preview": "preview.png",
+  "funding": {
+    "custom": [
+      "https://slashtype.co/siyuan"
+    ]
+  },
+  "keywords": [
+    "text expander",
+    "snippets",
+    "slash command",
+    "templates",
+    "slashtype",
+    "文本扩展",
+    "文本片段",
+    "模板"
+  ]
+}
