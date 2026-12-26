@@ -21,3 +21,8 @@ Expand `/keyword` text snippets right from SiYuan's `/` slash menu or quick snip
 - Documentation & direct download: https://slashtype.co/siyuan
 - Source code (MIT): https://github.com/founden-bot/slashtype-siyuan
 - Support: https://slashtype.co/security
+
+## Switching from TextExpander, Magical, or PhraseExpress?
+
+- **1-click local import:** Convert TextExpander CSV, Raycast JSON, Alfred, Espanso YAML, or PhraseExpress exports directly in your browser at [slashtype.co/import-snippets](https://slashtype.co/import-snippets).
+- **Pricing (no per-seat renewals):** 20 snippets free forever offline · **$39 once** Personal Lifetime (up to 5 Mac/Windows computers) · **$99/year flat Team Starter** (up to 10 computers, introductory rate through 31 March 2027) · **$240/year flat Team** (up to 25 computers). Compare 3-year costs at [slashtype.co/savings-calculator](https://slashtype.co/savings-calculator).
